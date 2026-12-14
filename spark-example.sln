@@ -10,6 +10,16 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "SolutionItems", "SolutionIt
 		LICENSE = LICENSE
 	EndProjectSection
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = ".github", ".github", "{F82EC65B-904C-49FE-B3B3-0816258C75EF}"
+	ProjectSection(SolutionItems) = preProject
+		.github\dependabot.yml = .github\dependabot.yml
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "workflows", "workflows", "{CDF11948-5F69-49F8-A4D8-56278A01EC10}"
+	ProjectSection(SolutionItems) = preProject
+		.github\workflows\build.yml = .github\workflows\build.yml
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -26,5 +36,9 @@ Global
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {80614BE3-670A-40DD-A7E3-DF507AAF782E}
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F82EC65B-904C-49FE-B3B3-0816258C75EF} = {7FE10FB9-243A-44B7-A557-126663971F10}
+		{CDF11948-5F69-49F8-A4D8-56278A01EC10} = {F82EC65B-904C-49FE-B3B3-0816258C75EF}
 	EndGlobalSection
 EndGlobal
