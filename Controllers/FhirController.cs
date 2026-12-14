@@ -97,7 +97,7 @@ public class FhirController : ControllerBase
     [HttpGet("{type}")]
     public async Task<FhirResponse> Search(string type)
     {
-        int start = FhirParameterParser.ParseIntParameter(Request.GetParameter(FhirParameter.SNAPSHOT_INDEX)) ?? 0;
+        int start = FhirParameterParser.ParseIntParameter(Request.GetParameter(FhirParameter.SnapshotIndex)) ?? 0;
         var searchparams = Request.GetSearchParams();
 
         return await _fhirService.SearchAsync(type, searchparams, start);
